@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="author" content="Fix Play" />
+		<meta name="description" content="Get in touch with the Fix Play customer care team about a repair, helpful tips, registering your repair shop or a collaboration." />
+		<meta name="keywords" content="contact, customer care, register repair shop, guitar help, ukulele help" />
+		<title>Contact - Fix Play</title>
+		<link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Acme&amp;family=Inter:wght@400;600&amp;family=Itim&amp;family=Katibeh&amp;family=Lateef:wght@400;700&amp;family=Marko+One&amp;display=swap" rel="stylesheet" />
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+	</head>
+	<body>
+
+		<!-- header -->
+		<header class="site-header">
+			<a class="logo" href="index.html"><img src="img/Logo.png" alt="Fix Play logo" title="Fix Play - home" /></a>
+			<nav class="nav" aria-label="Main">
+				<a href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair Shop</a>
+			</nav>
+			<form class="search" action="solutions.html">
+				<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg>
+				<input type="search" name="q" placeholder="Search Here" aria-label="Search repair shops" />
+			</form>
+			<details class="menu">
+				<summary aria-label="Menu"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 5h16M3 11h16M3 17h16"/></svg></summary>
+				<nav aria-label="Mobile">
+				<a href="index.html">Home</a>
+				<a href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair shop</a>
+			</nav>
+			</details>
+		</header>
+
+		<main>
+			<section class="contact">
+				<header class="contact-copy">
+					<h1 id="contact-title">Get In Touch</h1>
+					<p>We're here to help! Fill out the form to reach us. Our Customer Care Team is available to help you get the best experience out of us whether you have an issue repairing your instrument or looking for helpful tips or want to collaborate with us.</p>
+					<p>Everyone gets a personalized response, so please allow 24 hours during business hours for a reply. Our business hours are M-F from 9am to 5pm local-time</p>
+				</header>
+
+				<form class="form" id="contact-form" action="contact.html#sent">
+					<p>
+						<label for="first-name">First name</label>
+						<input id="first-name" name="first-name" type="text" placeholder="John" autocomplete="given-name" required />
+					</p>
+					<p>
+						<label for="last-name">Surname</label>
+						<input id="last-name" name="last-name" type="text" placeholder="Smith" autocomplete="family-name" required />
+					</p>
+
+					<p>
+						<label for="email">Your e-mail address</label>
+						<input id="email" name="email" type="email" placeholder="johnsmith@example.com" autocomplete="email" required />
+					</p>
+					<p>
+						<label for="email2">Confirm your e-mail address</label>
+						<input id="email2" name="email2" type="email" placeholder="johnsmith@example.com" autocomplete="email" required />
+					</p>
+
+					<p>
+						<label for="phone">Your phone number</label>
+						<input id="phone" name="phone" type="tel" placeholder="06 867 097 86" autocomplete="tel" />
+					</p>
+					<p class="full full-one">
+						<label for="topic">Select your topic</label>
+						<select id="topic" name="topic" required>
+							<option value="" selected disabled>Select Here</option>
+							<option>Repairing my instrument</option>
+							<option>Helpful tips</option>
+							<option>Register my repair shop</option>
+							<option>Collaboration</option>
+							<option>Other</option>
+						</select>
+					</p>
+
+					<fieldset class="full address-row">
+						<legend class="visually-hidden">Address</legend>
+						<p>
+							<label for="street">Street &amp; shop no.</label>
+							<input id="street" name="street" type="text" placeholder="Musicstraat 20" autocomplete="street-address" />
+						</p>
+						<p>
+							<label for="zip-num">Zip code</label>
+							<span class="zip">
+								<input id="zip-num" name="zip-num" type="text" inputmode="numeric" maxlength="4" placeholder="123" aria-label="Zip code digits" />
+								<input name="zip-letters" type="text" maxlength="2" placeholder="AB" aria-label="Zip code letters" />
+							</span>
+						</p>
+						<p>
+							<label for="city">City</label>
+							<input id="city" name="city" type="text" placeholder="Haarlem" autocomplete="address-level2" />
+						</p>
+					</fieldset>
+
+					<p class="full">
+						<label for="subject">Subject</label>
+						<input id="subject" name="subject" type="text" placeholder="Write Your Subject Here" required />
+					</p>
+					<p class="full">
+						<label for="message">Your message</label>
+						<textarea id="message" name="message" placeholder="Write Your Message Here..." required></textarea>
+					</p>
+
+					<p class="send"><input type="submit" value="Send" /></p>
+				</form>
+			</section>
+		</main>
+
+		<aside class="confirm" id="sent">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg>
+			<p id="confirm-text"><span>We have received your message</span><span>We will contact you within 24 hours</span></p>
+			<a href="#top">Close</a>
+		</aside>
+
+		<aside class="cookie-message" id="cookies">
+			<p>This website uses essential storage only for a better browsing experience.</p>
+			<a href="#cookies">Accept</a>
+		</aside>
+
+		<a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"/></svg></a>
+
+		<!-- footer -->
+		<footer class="site-footer">
+			<a class="active" href="contact.html">Contact US</a>
+			<a href="faq.html">FAQ</a>
+			<p class="site-footer-copy">&copy; 2026 Fix Play&trade; - &quot;Never take broken for an answer&quot;&reg;</p>
+		</footer>
+
+
+	</body>
+</html>

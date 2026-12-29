@@ -1,5 +1,5 @@
-Student name: Ahmed S aaraf
+Student name: Ahmed Shad Aaraf
 Student number: 759223
 Student class: IT1C
-GitHub Repository: https://github.com/as-aaraf/WebMarkup_final_proj.git
-GitHub Pages URL: your github pages URL
+GitHub Repository: https://github.com/as-aaraf/WebMarkup_final_proj
+GitHub Pages URL: https://as-aaraf.github.io/WebMarkup_final_proj/

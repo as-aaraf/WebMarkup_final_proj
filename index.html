@@ -1,49 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="nave">
-    <h1>
-      <img src="img/Logo.png" alt="">
-    </h1>
-    <h2>
-      <a href="" class="active" aria-current="page">Home</a>
-      <a href="">Problem</a>
-      <a href="">Maintanenc</a>
-      <a href="">Repair Shop</a>
-    </h2>
-  </header>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="author" content="Fix Play" />
+		<meta name="description" content="Fix Play helps you fix a broken guitar or ukulele with easy, step by step instructions and a repair shop finder near you." />
+		<meta name="keywords" content="guitar repair, ukulele repair, instrument maintenance, repair shops, DIY fixes" />
+		<title>Fix Play - Fix your guitar or ukulele</title>
+		<link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Acme&amp;family=Inter:wght@400;600&amp;family=Itim&amp;family=Katibeh&amp;family=Lateef:wght@400;700&amp;family=Marko+One&amp;display=swap" rel="stylesheet" />
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+	</head>
+	<body>
 
-  <main class="home-hero">
-    <img src="img/Home 1.svg" alt="Two acoustic guitars resting on a wooden table outdoors">
-  </main>
+		<!-- header -->
+		<header class="site-header">
+			<a class="logo" href="index.html"><img src="img/Logo.png" alt="Fix Play logo" title="Fix Play - home" /></a>
+			<nav class="nav" aria-label="Main">
+				<a href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair Shop</a>
+			</nav>
+			<form class="search" action="solutions.html">
+				<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg>
+				<input type="search" name="q" placeholder="Search Here" aria-label="Search repair shops" />
+			</form>
+			<details class="menu">
+				<summary aria-label="Menu"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 5h16M3 11h16M3 17h16"/></svg></summary>
+				<nav aria-label="Mobile">
+				<a class="active" href="index.html">Home</a>
+				<a href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair shop</a>
+			</nav>
+			</details>
+		</header>
+		<span class="stripe"></span>
 
-  <section class="intro">
-    <p class="intro-text"><span class="Brok">Broken Guitar or Ukulele?</span> <span class="intro-description">Fear not, you are at the right place. Fix your instrument with easy-to-follow instructions.</span></p>
-  </section>
+		<main>
+			<section class="hero">
+				<img src="img/Home%201.svg" alt="Close-up of an acoustic guitar" title="Fix Play - hero" />
+				<header class="hero-panel">
+					<h1>Broken Guitar or Ukulele?</h1>
+					<p> <em>Fear not,</em> You are at the right place. Fix your instrument with easy to follow instructions</p>
+				</header>
+			</section>
 
-  <section class="middle-section">
-  <figure class="card">
-    <img src="img/Guitar 1.jpg" alt="Guitar">
-    <figcaption class="label">Fix Your Guitar</figcaption>
-  </figure>
+			<section class="container picks">
+				<h2 class="visually-hidden">Choose your instrument</h2>
+				<figure>
+					<img src="img/Guitar%201.jpg" alt="Acoustic guitars hanging in a shop" title="Acoustic guitars" />
+					<figcaption><a class="picks-pill picks-pill-guitar" href="solutions.html#guitar">Fix Your Guitar</a></figcaption>
+				</figure>
+				<figure>
+					<img src="img/Ukulele%201.jpg" alt="Ukuleles hanging on a wall" title="Ukuleles" />
+					<figcaption><a class="picks-pill picks-pill-ukulele" href="solutions.html#ukulele">Fix Your Ukulele</a></figcaption>
+				</figure>
+			</section>
 
-  <figure class="card">
-    <img src="img/Ukulele 1.jpg" alt="Ukulele">
-    <figcaption class="label">Fix Your Ukulele</figcaption>
-  </figure>
-</section>
+			<p class="container section-tag"><span class="tag">Guitar</span></p>
+			<section class="topic-grid">
+				<h2 class="visually-hidden">Common guitar problems</h2>
+				<article class="card">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20neck.png" alt="Neck Bend" title="Neck Bend" /></figure>
+					<h3>Neck Bend</h3>
+					<p>When your neck is bowed in or outside its called Neck Bend.</p>
+					<a class="btn" href="solutions.html#guitar">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20Bridge.png" alt="Broken Bridge" title="Broken Bridge" /></figure>
+					<h3>Broken Bridge</h3>
+					<p>A bridge that lifts away from the instrument can become a structural problem and needs careful handling.</p>
+					<a class="btn" href="solutions.html#guitar">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/Fret%20problems.png" alt="Fret problems" title="Fret problems" /></figure>
+					<h3>Fret problems</h3>
+					<p>Uneven, sharp, loose, or worn frets may cause buzzing, dead notes, or discomfort while playing.</p>
+					<a class="btn" href="solutions.html#guitar">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/High%20action.png" alt="High action" title="High action" /></figure>
+					<h3>High action</h3>
+					<p>The strings sit unusually far above the fretboard, making notes harder to press down.</p>
+					<a class="btn" href="solutions.html#guitar">How to Fix</a>
+				</article>
+			</section>
+
+			<section class="cta">
+				<h2 class="visually-hidden">Find a repair shop</h2>
+				<img src="img/image-asset.webp" alt="Hand adjusting a guitar bridge" title="Need help from an expert?" />
+				<a class="cta-text" href="repair-shops.html"><span>Need help from an expert?</span><span>Look up the nearest repair shop now!</span></a>
+			</section>
+
+			<p class="container section-tag section-tag-far"><span class="tag">Ukulele</span></p>
+			<section class="topic-grid">
+				<h2 class="visually-hidden">Common ukulele problems</h2>
+				<article class="card">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20neck.png" alt="Neck Bend" title="Neck Bend" /></figure>
+					<h3>Neck Bend</h3>
+					<p>The neck may have too much forward bow or back-bow, affecting string height and clean fretting.</p>
+					<a class="btn" href="solutions.html#ukulele">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20Bridge.png" alt="Broken Bridge" title="Broken Bridge" /></figure>
+					<h3>Broken Bridge</h3>
+					<p>A bridge that lifts away from the instrument can become a structural problem and needs careful handling.</p>
+					<a class="btn" href="solutions.html#ukulele">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/Broken%20strings.png" alt="Broken strings" title="Broken strings" class="rot" /></figure>
+					<h3>Broken strings</h3>
+					<p>A snapped string needs to be removed carefully and replaced with the correct type and gauge.</p>
+					<a class="btn" href="solutions.html#ukulele">How to Fix</a>
+				</article>
+				<article class="card">
+					<figure class="card-media"><img src="img/Worn%20or%20damaged%20nut.png" alt="Worn or damaged nut" title="Worn or damaged nut" /></figure>
+					<h3>Worn or damaged nut</h3>
+					<p>A cracked nut, badly worn slot, or string that catches at the nut can cause tuning or playing problems.</p>
+					<a class="btn" href="solutions.html#ukulele">How to Fix</a>
+				</article>
+			</section>
+
+			<section class="reviews">
+				<h2 id="reviews-title">Trusted by many musicians and DIY experts</h2>
+				<ul class="reviews-cards">
+					<li class="review">
+						<span class="stars stars-5" title="5 out of 5 stars"></span>
+						<header>
+							<h3>They saved my guitar</h3>
+							<p>I was worried that I broke my father's guitar. But this website helped me fix it before he found out.</p>
+						</header>
+						<footer class="review-who">
+							<img src="img/reviewer-justin.svg" alt="Portrait of Justin" title="Justin" />
+							<p><strong>Justin</strong><span>18/01/1026</span></p>
+						</footer>
+					</li>
+					<li class="review">
+						<span class="stars stars-3" title="3 out of 5 stars"></span>
+						<header>
+							<h3>At least they pointed me in the right direction</h3>
+							<p>They didn't have the exact fix for my problem. But now i know a repair shop near me</p>
+						</header>
+						<footer class="review-who">
+							<img src="img/reviewer-james.svg" alt="Portrait of James" title="James" />
+							<p><strong>James</strong><span>21/10/2026</span></p>
+						</footer>
+					</li>
+				</ul>
+			</section>
+		</main>
+
+		<aside class="cookie-message" id="cookies">
+			<p>This website uses essential storage only for a better browsing experience.</p>
+			<a href="#cookies">Accept</a>
+		</aside>
+
+		<a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"/></svg></a>
+
+		<!-- footer -->
+		<footer class="site-footer">
+			<a href="contact.html">Contact Us</a>
+			<a href="faq.html">FAQ</a>
+			<p class="site-footer-copy">&copy; 2026 Fix Play&trade; - &quot;Never take broken for an answer&quot;&reg;</p>
+		</footer>
 
 
-  <footer>
-    <p>Copyright © 2023</p>
-    <p>Privacy Policy</p>
-    <p>Terms of Service</p>
-  </footer>
-</body>
+	</body>
 </html>

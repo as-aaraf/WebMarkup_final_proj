@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="author" content="Fix Play" />
+		<meta name="description" content="Browse common guitar and ukulele problems such as neck bend, fret buzz and loose bridges, and find out how to fix them." />
+		<meta name="keywords" content="guitar problems, ukulele problems, neck bend, fret buzz, how to fix" />
+		<title>Solutions - Fix Play</title>
+		<link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Acme&amp;family=Inter:wght@400;600&amp;family=Itim&amp;family=Katibeh&amp;family=Lateef:wght@400;700&amp;family=Marko+One&amp;display=swap" rel="stylesheet" />
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+	</head>
+	<body>
+
+		<!-- header -->
+		<header class="site-header">
+			<a class="logo" href="index.html"><img src="img/Logo.png" alt="Fix Play logo" title="Fix Play - home" /></a>
+			<nav class="nav" aria-label="Main">
+				<a class="active" href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair Shop</a>
+			</nav>
+			<form class="search" action="solutions.html">
+				<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg>
+				<input type="search" name="q" placeholder="Search Here" aria-label="Search repair shops" />
+			</form>
+			<details class="menu">
+				<summary aria-label="Menu"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 5h16M3 11h16M3 17h16"/></svg></summary>
+				<nav aria-label="Mobile">
+				<a href="index.html">Home</a>
+				<a class="active" href="solutions.html">Solution</a>
+				<a href="maintenance.html">Maintenance</a>
+				<a href="repair-shops.html">Repair shop</a>
+			</nav>
+			</details>
+		</header>
+
+		<main>
+			<input class="visually-hidden" type="radio" name="kind" id="kind-all" checked />
+			<input class="visually-hidden" type="radio" name="kind" id="kind-guitar" />
+			<input class="visually-hidden" type="radio" name="kind" id="kind-ukulele" />
+			<section class="banner">
+				<img src="img/solutions-banner.png" alt="A broken guitar and ukulele in a repair workshop" title="Repair workshop" />
+				<header class="banner-text">
+					<h1 id="solutions-title">Never take broken for an answer</h1>
+					<p>Browse common guitar and ukulele problems.</p>
+				</header>
+			</section>
+
+			<fieldset class="tabs">
+				<legend class="visually-hidden">Filter by instrument</legend>
+				<label class="tag" for="kind-all">All</label>
+				<label class="tag" for="kind-guitar">Guitar</label>
+				<label class="tag" for="kind-ukulele">Ukulele</label>
+			</fieldset>
+
+			<section class="solutions-grid">
+				<h2 class="visually-hidden">Problems and solutions</h2>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20neck.png" alt="Neck Bend" title="Neck Bend" /></figure>
+					<h3>Neck Bend</h3>
+					<p>When your neck is bowed in or outside its called Neck Bend.</p>
+					<a class="btn" href="faq.html#high-action">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Fret%20problems.png" alt="Fret problems" title="Fret problems" /></figure>
+					<h3>Fret problems</h3>
+					<p>Uneven, sharp, loose, or worn frets may cause buzzing, dead notes, or discomfort while playing.</p>
+					<a class="btn" href="faq.html#buzz">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/High%20action.png" alt="High action" title="High action" /></figure>
+					<h3>High action</h3>
+					<p>The strings sit unusually far above the fretboard, making notes harder to press down.</p>
+					<a class="btn" href="faq.html#high-action">How to Fix</a>
+				</article>
+
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Worn%20or%20damaged%20nut.png" alt="Worn or damaged nut" title="Worn or damaged nut" /></figure>
+					<h3>Worn or damaged nut</h3>
+					<p>A cracked nut, badly worn slot, or string that catches at the nut can cause tuning or playing problems.</p>
+					<a class="btn" href="faq.html#tuning">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Broken%20Guitar%20Bridge.png" alt="Broken Bridge" title="Broken Bridge" /></figure>
+					<h3>Broken Bridge</h3>
+					<p>A bridge that lifts away from the instrument can become a structural problem and needs careful handling.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+				<article class="card" id="broken-strings" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Broken%20strings.png" alt="Broken strings" title="Broken strings" class="rot" /></figure>
+					<h3>Broken strings</h3>
+					<p>A snapped string needs to be removed carefully and replaced with the correct type and gauge.</p>
+					<a class="btn" href="faq.html#broken-strings">How to Fix</a>
+				</article>
+
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Loose%20bridge.png" alt="Loose bridge" title="Loose bridge" /></figure>
+					<h3>Loose bridge</h3>
+					<p>A bridge that lifts away from the instrument can become a structural problem and needs careful handling.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Loose%20tuning%20pegs.png" alt="Loose tuning pegs" title="Loose tuning pegs" /></figure>
+					<h3>Loose tuning pegs</h3>
+					<p>A tuning key, knob, bushing, or mounting screw feels loose or moves unexpectedly.</p>
+					<a class="btn" href="faq.html#tuning">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Loose%20strap%20button.png" alt="Loose strap" title="Loose strap" /></figure>
+					<h3>Loose strap</h3>
+					<p>The strap button or its screw moves, which may let the strap slip off while playing.</p>
+					<a class="btn" href="maintenance.html">How to Fix</a>
+				</article>
+
+				<article class="card" data-instrument="guitar">
+					<figure class="card-media"><img src="img/Bridge%20pins%20lifting%20out.png" alt="Bridge pins lifting out" title="Bridge pins lifting out" /></figure>
+					<h3>Bridge pins lifting out</h3>
+					<p>A bridge pin rises while a steel-string acoustic guitar is being tuned or played.</p>
+					<a class="btn" href="faq.html#tuning">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Rattle%20inside%20the%20body.png" alt="Rattle inside the body" title="Rattle inside the body" /></figure>
+					<h3>Rattle inside the body</h3>
+					<p>A loose part, brace, wire, or other object creates a rattle inside an acoustic guitar or ukulele.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Worn%20or%20poorly%20seated%20saddle.png" alt="Worn or poorly seated saddle" title="Worn or poorly seated saddle" /></figure>
+					<h3>Worn or poorly seated saddle</h3>
+					<p>A saddle appears cracked, uneven, or loose in its slot and may contribute to poor string contact or buzzing.</p>
+					<a class="btn" href="faq.html#buzz">How to Fix</a>
+				</article>
+
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/String%20binding%20at%20the%20nut.png" alt="String binding at nut" title="String binding at nut" /></figure>
+					<h3>String binding at nut</h3>
+					<p>A string catches at the nut and jumps in pitch, pings during tuning, or returns to pitch inconsistently.</p>
+					<a class="btn" href="faq.html#tuning">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Corroded%20or%20worn%20strings.png" alt="Corroded or worn strings" title="Corroded or worn strings" /></figure>
+					<h3>Corroded or worn strings</h3>
+					<p>Strings look rusty, feel rough, lose brightness, or no longer hold tuning as reliably.</p>
+					<a class="btn" href="faq.html#broken-strings">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="ukulele">
+					<figure class="card-media"><img src="img/Nylon%20string%20knot%20slipping%20at%20the%20bridge.png" alt="String slipping at the bridge" title="String slipping at the bridge" /></figure>
+					<h3>String slipping at the bridge</h3>
+					<p>A nylon string gradually slips at a tie-block bridge or the knot moves while tuning.</p>
+					<a class="btn" href="faq.html#broken-strings">How to Fix</a>
+				</article>
+
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Cracked%20headstock.png" alt="Cracked head-stock" title="Cracked head-stock" /></figure>
+					<h3>Cracked head-stock</h3>
+					<p>A crack appears near the tuning machines or where the neck meets the headstock.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Loose%20neck%20joint.png" alt="Loose neck joint" title="Loose neck joint" /></figure>
+					<h3>Loose neck joint</h3>
+					<p>The neck-to-body joint shows movement or a visible gap.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+				<article class="card" data-instrument="guitar ukulele">
+					<figure class="card-media"><img src="img/Opening%20seam.png" alt="Opening seam" title="Opening seam" /></figure>
+					<h3>Opening seam</h3>
+					<p>A glued joint along the body begins to separate or show any sign.</p>
+					<a class="btn" href="repair-shops.html">How to Fix</a>
+				</article>
+			</section>
+
+			<section class="cta cta-narrow">
+				<h2 class="visually-hidden">Find a repair shop</h2>
+				<img src="img/image-asset.webp" alt="Hand adjusting a guitar bridge" title="Need help from an expert?" />
+				<a class="cta-text" href="repair-shops.html"><span>Need help from an expert?</span><span>Look up the nearest repair shop now!</span></a>
+			</section>
+		</main>
+
+		<aside class="cookie-message" id="cookies">
+			<p>This website uses essential storage only for a better browsing experience.</p>
+			<a href="#cookies">Accept</a>
+		</aside>
+
+		<a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"/></svg></a>
+
+		<!-- footer -->
+		<footer class="site-footer">
+			<a href="contact.html">Contact Us</a>
+			<a href="faq.html">FAQ</a>
+			<p class="site-footer-copy">&copy; 2026 Fix Play&trade; - &quot;Never take broken for an answer&quot;&reg;</p>
+		</footer>
+
+
+	</body>
+</html>
